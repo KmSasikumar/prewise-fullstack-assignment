@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+
+# Environment / local
+.env*
+!.env.example
+
+# Assessment spec — provided by Prewise, not part of the submitted code
+Full_Stack_Assignment_PRD.docx
+
+# OS / editor
+.DS_Store
+*.log
